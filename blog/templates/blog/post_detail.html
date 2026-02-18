@@ -1,0 +1,16 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}{{ post.titulo }}{% endblock %}
+
+{% block content %}
+  {% if post %}
+    <h1>{{ post.titulo }}</h1>
+    <p><strong>Autor:</strong> {% if post.author %}{{ post.author }}{% else %}Sin autor{% endif %}</p>
+    <p><strong>Categoria:</strong> {% if post.category %}{{ post.category }}{% else %}Sin categoria{% endif %}</p>
+    <p><em>{{ post.fecha_publicacion }}</em></p>
+    <hr>
+    <div>{{ post.contenido }}</div>
+  {% else %}
+    <p>Publicación no encontrada.</p>
+  {% endif %}
+{% endblock %}

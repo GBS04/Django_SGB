@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Mi Blog{% endblock %}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; }
+        nav a { margin-right: 12px; }
+        .container { max-width: 800px; }
+    </style>
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <nav>
+        <a href="{% url 'blog:post_list' %}">Inicio</a>
+        <a href="{% url 'blog:crear_post' %}">Nuevo Post</a>
+        <a href="{% url 'blog:crear_autor' %}">Nuevo Autor</a>
+        <a href="{% url 'blog:crear_categoria' %}">Nueva Categoria</a>
+    </nav>
+    <hr>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}Lista de Publicaciones{% endblock %}
+
+{% block content %}
+    <h1>Lista de Publicaciones</h1>
+
+    <form method="get" action="." style="margin-bottom:16px;">
+        <div style="margin-bottom:6px;">{{ busqueda_forma.busqueda.label_tag }} {{ busqueda_forma.busqueda }}</div>
+        <div style="margin-bottom:6px;">{{ busqueda_forma.autor.label_tag }} {{ busqueda_forma.autor }}</div>
+        <div style="margin-bottom:6px;">{{ busqueda_forma.categoria.label_tag }} {{ busqueda_forma.categoria }}</div>
+        <button type="submit">Buscar</button>
+    </form>
+
+    <ul>
+    {% for post in posts %}
+        <li>
+            <a href="{% url 'blog:post_detalle' post.pk %}">{{ post.titulo }}</a>
+            - {{ post.fecha_publicacion }}{% if post.author %} ({{ post.author }}){% endif %}
+        </li>
+    {% empty %}
+        <li>No hay publicaciones.</li>
+    {% endfor %}
+    </ul>
+{% endblock %}
