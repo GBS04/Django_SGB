@@ -2,13 +2,6 @@
 
 Proyecto Django con patrón MVT que incluye herencia de plantillas, 3 modelos y formularios de búsqueda e inserción.
 
-## Requisitos Cumplidos
-
-✅ Herencia HTML (`blog/templates/blog/base.html`)  
-✅ 3 modelos: `post`, `autor`, `categoria` (`blog/models.py`)  
-✅ Formularios para insertar datos en cada modelo (`blog/forms.py`)  
-✅ Formulario de búsqueda en BD (`blog/views.py` - `post_list`)  
-
 ## Instalación y Ejecución
 
 Desde la carpeta `CursoPython/Django_SGB`:
