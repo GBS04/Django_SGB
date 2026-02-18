@@ -2,18 +2,6 @@
 
 Proyecto Django con patrón MVT que incluye herencia de plantillas, 3 modelos y formularios de búsqueda e inserción.
 
-## Instalación y Ejecución
-
-Desde la carpeta `CursoPython/Django_SGB`:
-
-```bash
-python manage.py migrate
-python manage.py createsuperuser
-python manage.py runserver
-```
-
-Luego abre `http://127.0.0.1:8000/` en tu navegador.
-
 ## Orden de Prueba
 
 ### 1. Crear Datos (Formularios de Inserción)
